@@ -1,175 +1,81 @@
-<h1 align="center">Hi, I'm Harish Chandra Thakur</h1>
-
-<h3 align="center">
-  Software Engineering Intern @ Dumroo.ai | AI/RAG | Full-Stack | Data Engineering
-</h3>
+<h1 align="center">Harish Chandra Thakur</h1>
 
 <p align="center">
-  <a href="https://github.com/hcthakur2004">GitHub</a> •
-  <a href="https://linkedin.com/in/harish-chandra-thakur-b0ab9424a">LinkedIn</a> •
-  <a href="mailto:hcthakur2004@gmail.com">Email</a>
+  <strong>Software Developer @ Dumroo.ai | Backend Engineering | Data Engineering | Applied AI</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+AI%2FRAG+systems+and+full-stack+products;Working+with+Python%2C+FastAPI%2C+React%2C+Node.js+and+SQL;Open-source+contributor+to+OpenLineage;Data+engineering%2C+ETL%2C+RLS+and+enterprise+integrations" alt="Typing SVG" />
+  <a href="https://linkedin.com/in/harish-chandra-thakur-b0ab9424a">LinkedIn</a> |
+  <a href="mailto:hcthakur2004@gmail.com">Email</a> |
+  <a href="https://interview-studio-sxvl.onrender.com/">Interview Studio</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hcthakur2004&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+## About
 
----
+I am a full-time Software Developer at **Dumroo.ai**, promoted from Software Development Intern in June 2026. I build production backend, data, analytics, and AI systems with TypeScript, Python, PostgreSQL, FastAPI, Node.js, and React.
 
-## About Me
+My work focuses on:
 
-I am a Software Development Intern at **Dumroo.ai**, working across AI engineering, full-stack development, backend APIs, data engineering, and production database workflows.
+- Backend services, multi-tenant PostgreSQL systems, authentication, and API integrations
+- Data ingestion, ETL, reconciliation, analytics correctness, and natural-language-to-SQL workflows
+- RAG and LLM applications with durable jobs, schema-validated output, and source-grounded retrieval
+- Open-source reliability improvements across Python, Java, Go, dbt, and cloud-native projects
 
-My work includes building **RAG-based education features**, designing **ETL and validation pipelines**, implementing **ClassLink / OneRoster integrations**, debugging **Supabase authentication and provisioning systems**, and contributing to open source through **OpenLineage**.
+## Engineering Highlights
 
-- B.E. Information Science Engineering, Bangalore Institute of Technology, Class of 2026
-- Current focus: AI/RAG systems, backend engineering, data pipelines, SaaS integrations, and open-source engineering
-- Strongest stack: Python, TypeScript, React, Node.js, FastAPI, PostgreSQL/Supabase, SQL, ChromaDB
-- Open to: Software Engineer, Backend Engineer, Full-Stack Engineer, AI Engineer, Data Engineer, and RAG/LLM Engineer roles
-
----
-
-## Experience Highlights
-
-### Dumroo.ai - Software Development Intern
-
-- Built ETL and validation workflows for **250,000+ attendance records** and **80+ unstructured Excel sheets**, normalizing school datasets into Supabase/PostgreSQL schemas.
-- Designed schema-mapped ingestion pipelines for client school datasets including demographics, assessments, attendance, enrollments, and behavioral records.
-- Worked on **ClassLink SSO** and **OneRoster v1.1** integration to sync schools, classes, teachers, students, and enrollments for enterprise district onboarding.
-- Audited Supabase PostgreSQL schemas and deployed **Row-Level Security policies** across identity, academic, roster, financial, and tenant-scoped tables.
-- Debugged production ingestion and authentication issues involving Supabase GoTrue, identity mapping, `pgcrypto` hashing, null tokens, and manual user provisioning.
-- Built AI/RAG workflows using FastAPI, vector databases, structured prompts, and Gemini/OpenAI-style APIs for education use cases.
-- Refactored Google OAuth flows and worked with Google Drive / Classroom APIs, sync-state tracking, and integration testing.
-
----
-
-## Open Source
-
-### OpenLineage
-
-I actively contribute to **OpenLineage**, an LF AI & Data open-source data lineage project. I have contributed **9 merged pull requests** across Python client reliability, dbt integration, Great Expectations integration, common utilities, transport handling, CI metadata detection, and regression test coverage.
-
-- [PR #4489](https://github.com/OpenLineage/OpenLineage/pull/4489) - Fixed dbt provider runtime edge cases with null guards and parametrized tests.
-- [PR #4503](https://github.com/OpenLineage/OpenLineage/pull/4503) - Improved UTF-8 handling for dbt logs, manifest files, metadata JSON, and YAML artifacts.
-- [PR #4561](https://github.com/OpenLineage/OpenLineage/pull/4561) - Enhanced GitHub Actions pull request detection for `refs/pull/<number>/head`.
-- [PR #4586](https://github.com/OpenLineage/OpenLineage/pull/4586) - Isolated Datadog transport config defaults and added regression coverage.
-- [PR #4624](https://github.com/OpenLineage/OpenLineage/pull/4624) - Fixed trailing command option parsing.
-- [PR #4627](https://github.com/OpenLineage/OpenLineage/pull/4627) - Preserved nullable chain input behavior.
-- [PR #4656](https://github.com/OpenLineage/OpenLineage/pull/4656) - Added support for local `file://` URI paths in Python file transport.
-- [PR #4679](https://github.com/OpenLineage/OpenLineage/pull/4679) - Preserved Great Expectations datasource URL ports during credential stripping.
-- [PR #4696](https://github.com/OpenLineage/OpenLineage/pull/4696) - Restored Python HTTP debuglevel after failed emits and added regression coverage.
-
-Also contributed to CNCF / LFX Mentorship documentation through [PR #1835](https://github.com/cncf/mentoring/pull/1835).
----
+- Validated an analytics platform spanning **40+ PostgreSQL tables and 7 RPCs**, reconciling **80 UI-to-database scenarios** across metrics, joins, access scope, and SQL safety.
+- Led multi-environment SIS ingestion for **1,496 students and 5,297 enrollments per environment**, resolving **3,392 ambiguous roster mappings** with deterministic identifiers.
+- Built ETL and validation workflows for **250,000+ attendance records** and **80+ unstructured Excel sheets**.
+- Reconciled **432 classroom records** and validated **344 IEP records**, using transactional checks to prevent invalid production relationships.
+- Delivered **16 upstream merged pull requests** across OpenLineage, Apicurio Registry, KubeVela, krkn-ai, and CNCF Mentoring.
 
 ## Featured Projects
 
-### JEE Textbook Q&A System
+### [Interview Studio](https://github.com/hcthakur2004/Interview-studio) | [Live](https://interview-studio-sxvl.onrender.com/)
 
-AI-powered textbook question-answering system using Retrieval-Augmented Generation.
+Evidence-grounded interview preparation platform built with Next.js, TypeScript, Express.js, MongoDB, Gemini, Tavily, Zod, and Docker.
 
-- Built a RAG pipeline for natural language Q&A over **1,400+ page physics textbooks**.
-- Implemented PDF ingestion, chunking, embeddings, semantic search, and persistent ChromaDB vector storage.
-- Built a FastAPI backend and React frontend for grounded answer generation and source citation display.
-- Integrated Groq and Google Gemini APIs.
-- Reduced restart time by **95%** using persistent vector storage.
+- Converts source-backed company research into editable preparation kits and deterministic study plans.
+- Uses schema-validated AI generation, durable queued jobs, resumable workflows, rate limiting, and SSRF-safe source ingestion.
 
-Repository: [AI-powered-Q-A-system-for-JEE-Physics-using-RAG](https://github.com/hcthakur2004/AI-powered-Q-A-system-for-JEE-Physics-using-RAG)
+### [JEE Textbook Q&A System](https://github.com/hcthakur2004/AI-powered-Q-A-system-for-JEE-Physics-using-RAG)
 
----
+Citation-backed RAG system over **1,400+ pages** of physics textbooks using FastAPI, React, ChromaDB, Sentence Transformers, Gemini, and Groq.
 
-### Clinic Front Desk System
+- Implements PDF ingestion, chunking, embeddings, semantic retrieval, persistent vector storage, and source citations.
+- Reduced application restart time by **95%** through persistent ChromaDB storage.
 
-Full-stack clinic management system for front-desk workflows.
+### [SAP Order-to-Cash Graph Explorer](https://github.com/hcthakur2004/sap-o2c-graph--explorer) | [Live](https://sap-o2c-graph-explorer-8bpi.onrender.com)
 
-- Built REST APIs with JWT authentication and role-based access control.
-- Implemented relational database schemas for doctors, patients, appointments, and queue lifecycle tracking.
-- Designed real-time queue status transitions for patient flow management.
+Graph-based SAP Order-to-Cash explorer with natural-language-to-SQL querying and dataset-grounded answers.
 
-Repository: [Front-Desk-System-of-Clinic](https://github.com/hcthakur2004/Front-Desk-System-of-Clinic)  
-Live: [front-desk-system-of-clinic.netlify.app](https://front-desk-system-of-clinic.netlify.app/)
+## Open Source
 
----
+| Organization | Merged PRs | Selected work |
+| --- | ---: | --- |
+| [OpenLineage](https://github.com/OpenLineage/OpenLineage/pulls?q=is%3Apr+author%3Ahcthakur2004+is%3Amerged) | 10 | Python client reliability, dbt, Great Expectations, transports, UTF-8 configuration |
+| [Apicurio Registry](https://github.com/Apicurio/apicurio-registry/pulls?q=is%3Apr+author%3Ahcthakur2004+is%3Amerged) | 3 | MCP validation, SQL binding, Java DTO serialization |
+| [KubeVela](https://github.com/kubevela/kubevela/pull/7269) | 1 | Go SDK argument parsing |
+| [krkn-ai](https://github.com/krkn-chaos/krkn-ai/pull/395) | 1 | Elasticsearch configuration reliability |
+| [CNCF Mentoring](https://github.com/cncf/mentoring/pull/1835) | 1 | LFX mentorship catalog maintenance |
 
-## Tech Stack
+Selected pull requests: [OpenLineage #4696](https://github.com/OpenLineage/OpenLineage/pull/4696), [OpenLineage #4679](https://github.com/OpenLineage/OpenLineage/pull/4679), [OpenLineage #4509](https://github.com/OpenLineage/OpenLineage/pull/4509), [Apicurio #9157](https://github.com/Apicurio/apicurio-registry/pull/9157), and [KubeVela #7269](https://github.com/kubevela/kubevela/pull/7269).
 
-### Languages
+## Technology
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-### Frontend / Backend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-
-### Data / AI / Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_DB-5B5BD6?style=flat)
-![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-00AEEF?style=flat)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=google&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
-
----
+**Languages:** Python, TypeScript, JavaScript, Java, C++, SQL<br>
+**Backend:** FastAPI, Node.js, Express.js, NestJS, REST APIs<br>
+**Data:** PostgreSQL, Supabase, MySQL, MongoDB, SQLite, ETL, data validation, data reconciliation<br>
+**AI:** RAG, LLM integration, ChromaDB, Gemini, Groq, vector databases<br>
+**Integrations:** ClassLink, OneRoster, Google OAuth, Drive, Classroom APIs<br>
+**Tools:** Git, GitHub, Docker, CI/CD, Postman, Pytest, Vitest
 
 ## Achievements
 
-- Ranked **352 out of 5.5 lakh** participants in TCS CodeVita Season 13.
-- Top 10 nationwide in FinWiz Fintech Challenge.
+- Ranked **352 out of 5.5 lakh participants** in TCS CodeVita Season 13.
+- Placed **Top 10 nationwide** in the FinWiz Fintech Challenge.
 
----
+## Contact
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hcthakur2004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hcthakur2004&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hcthakur2004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-## Activity Graph
-
-![Harish's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=hcthakur2004&theme=tokyo-night&hide_border=true)
-
----
-
-## Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/harish-chandra-thakur-b0ab9424a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hcthakur2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+- LinkedIn: [Harish Chandra Thakur](https://linkedin.com/in/harish-chandra-thakur-b0ab9424a)
+- Email: [hcthakur2004@gmail.com](mailto:hcthakur2004@gmail.com)
