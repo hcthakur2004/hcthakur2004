@@ -23,10 +23,15 @@ My work focuses on:
 
 ## Engineering Highlights
 
-- Validated an analytics platform spanning **40+ PostgreSQL tables and 7 RPCs**, reconciling **80 UI-to-database scenarios** across metrics, joins, access scope, and SQL safety.
-- Led multi-environment SIS ingestion for **1,496 students and 5,297 enrollments per environment**, resolving **3,392 ambiguous roster mappings** with deterministic identifiers.
-- Built ETL and validation workflows for **250,000+ attendance records** and **80+ unstructured Excel sheets**.
-- Reconciled **432 classroom records** and validated **344 IEP records**, using transactional checks to prevent invalid production relationships.
+- Own PostgreSQL/Supabase database engineering across development, staging, and production, including schema migrations, relational integrity, tenant access controls, production loads, and backup/restore workflows.
+- Ingested **2 million+ records** across multiple school districts' roster, enrollment, assessment, and attendance datasets, including **80+ unstructured Excel sheets**, for analytics and AI/RAG workflows.
+- Built production SIS ETL with district-scoped identity matching, deduplication, attendance normalization, and dry-run SQL transactions with rollback guards.
+- Developed independent source-to-database reconciliation that recomputed expected records from raw CSVs and passed **48/48 production checks**, with zero missing or extra rows across the tables checked.
+- Designed dependency-aware database offboarding with protected-record checks, table-level backups, and restore validation. All **44 production steps** matched expected counts and preserved-record checks passed.
+- Led Insight Studio V3's analytics layer from architecture through implementation and QA, consolidating **10 assessment-recency implementations into 1 tested primitive** and validating access/privacy controls on Dev and staging.
+- Validated Analytics V3 across **40+ PostgreSQL tables and 7 RPCs**, reconciling **80 UI-to-database scenarios** for metrics, joins, tenant scope, and SQL safety.
+- Engineered Rooboo V3 AI context, memory, tool routing, versioned canvas state, durable attachments, and session restoration.
+- Built a staff onboarding console for import review, approval, promotion, rollback, SFTP key management, and queued emails, with database-backed authorization tests and Dev deployment.
 - Delivered **16 upstream merged pull requests** across OpenLineage, Apicurio Registry, KubeVela, krkn-ai, and CNCF Mentoring.
 
 ## Featured Projects
@@ -37,6 +42,14 @@ Evidence-grounded interview preparation platform built with Next.js, TypeScript,
 
 - Converts source-backed company research into editable preparation kits and deterministic study plans.
 - Uses schema-validated AI generation, durable queued jobs, resumable workflows, rate limiting, and SSRF-safe source ingestion.
+
+### SmartClipping — Video Processing & Publishing Studio
+
+Private personal project extending a local creator workflow with Python, FFmpeg, faster-whisper, JavaScript, and YouTube/Instagram APIs.
+
+- Extended video processing with chunked transcription, selective downloads, editable captions, vertical rendering, and persisted project state.
+- Implemented scheduled publishing queues with confirmed platform IDs, progress tracking, and local media cleanup.
+- Validated changes against a project suite of **337 passing tests** and used the local MVP in a creator workflow.
 
 ### [JEE Textbook Q&A System](https://github.com/hcthakur2004/AI-powered-Q-A-system-for-JEE-Physics-using-RAG)
 
@@ -65,7 +78,7 @@ Selected pull requests: [OpenLineage #4696](https://github.com/OpenLineage/OpenL
 
 **Languages:** Python, TypeScript, JavaScript, Java, C++, SQL<br>
 **Backend:** FastAPI, Node.js, Express.js, NestJS, REST APIs<br>
-**Data:** PostgreSQL, Supabase, MySQL, MongoDB, SQLite, ETL, data validation, data reconciliation<br>
+**Data:** PostgreSQL, Supabase, MySQL, MongoDB, SQLite, ETL, data quality, data reconciliation, schema migrations, Row-Level Security, backup/restore<br>
 **AI:** RAG, LLM integration, ChromaDB, Gemini, Groq, vector databases<br>
 **Integrations:** ClassLink, OneRoster, Google OAuth, Drive, Classroom APIs<br>
 **Tools:** Git, GitHub, Docker, CI/CD, Postman, Pytest, Vitest
